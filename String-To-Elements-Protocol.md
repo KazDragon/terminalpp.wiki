@@ -28,39 +28,39 @@ E.g. \U16DD = the 'ᛝ' character.
 ### Character Set
 +   \c?
 
-? = x: default character set (currently US ASCII)
-? = A: UK
-? = B: US ASCII
-? = 0: DEC
-? = U: SCO
+* ? = x: default character set (currently US ASCII)
+* ? = A: UK
+* ? = B: US ASCII
+* ? = 0: DEC
+* ? = U: SCO
 
 E.g. \c0
 
 ### Intensity
 +   \i?
 
-? = x: default intensity (currenly normal)
-? = >: bold intensity
-? = =: normal intensity
-? = <: faint intensity
+* ? = x: default intensity (currenly normal)
+* ? = >: bold intensity
+* ? = =: normal intensity
+* ? = <: faint intensity
 
 E.g. \i>
 
 ### Polarity
 +   \p?
 
-? = x: default polarity (currently positive)
-? = +: positive polarity
-? = -: negative polarity
+* ? = x: default polarity (currently positive)
+* ? = +: positive polarity
+* ? = -: negative polarity
 
 E.g. \p-
 
 ### Underlining
 +   \u?
 
-? = x: default underlining (currently off)
-? = +: underlining on
-? = -: underlining off
+* ? = x: default underlining (currently off)
+* ? = +: underlining on
+* ? = -: underlining off
 
 E.g. \u+
 
@@ -71,11 +71,11 @@ See http://www.mudpedia.org/wiki/ANSI_colors for exact colours
 
 + \[?
 
-? = 0..9: change the foreground colour.
+* ? = 0..9: change the foreground colour.
 
 + \]?
 
-? = 0..9: change the background colour.
+* ? = 0..9: change the background colour.
 
 E.g. \[6\]0 (cyan on a black background)
 
@@ -88,9 +88,9 @@ For the overlap with the original 16 colours, use the 16-colour codes above.
 #### Central 216 Colours
 +   \<?R?G?B
 
-?R = 0..5: intensity of red value as foreground
-?G = 0..5: intensity of green value as foreground
-?B = 0..5: intensity of blue value as foreground
+* ?R = 0..5: intensity of red value as foreground
+* ?G = 0..5: intensity of green value as foreground
+* ?B = 0..5: intensity of blue value as foreground
 To match up to the colour chart, the following conversion is applied:
 
 colour = (?R x 36) + (?G x 6) + (?B) + 16
@@ -99,9 +99,9 @@ E.g. \<510: (5 x 36) + (1 x 6) + (0) + 16 = foreground colour 202, a deep orange
 
 +   \>?R?G?B
 
-?R = 0..5: intensity of red value as background
-?G = 0..5: intensity of green value as background
-?B = 0..5: intensity of blue value as background
+* ?R = 0..5: intensity of red value as background
+* ?G = 0..5: intensity of green value as background
+* ?B = 0..5: intensity of blue value as background
 
 See above for colour chart meanings.
 
@@ -110,7 +110,7 @@ E.g. \>135: (1 x 36) + (3 x 6) + (5) + 16 = background colour 75, a greeny-blue.
 #### Greyscale Colours
 +   \{?
 
-? = 0..23: grey intensity as foreground
+* ? = 0..23: grey intensity as foreground
 
 colour = ? + 232
 
@@ -118,7 +118,7 @@ E.g. \{12: = 12 + 232 = colour 244, a medium grey on the foreground.
 
 +   \}?
 
-? = 0..23: grey intensity as background
+* ? = 0..23: grey intensity as background
 
 See above for colour chart meanings.
 
