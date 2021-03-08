@@ -6,7 +6,7 @@ This document describes a method whereby these codes can be placed in-line in te
 ## Details
 
 ### Escape
-+   \\: \
++   \\\\: \\
 
 ### Default
 +   \x: set all attributes to their default values
